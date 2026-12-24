@@ -66,7 +66,8 @@ figcaption{margin-top:1.1rem;color:#d2c9e0;font-weight:500;white-space:nowrap;di
 .icon{width:72px;height:72px;border-radius:18px;margin-bottom:1.6rem}
 .card h3{font-size:clamp(2.2rem,4.4vw,4.2rem)}
 .card-text p{margin-top:1.1rem;font-size:1.2rem;color:#ddd5e9}
-.card-text .stat{color:#fff;font-weight:600}
+.stats{list-style:none;margin:1.6rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.9rem 2.2rem;font-size:1rem;color:#ddd5e9}
+.stats strong{display:block;font-size:2.1rem;line-height:1.05;letter-spacing:-.04em;font-weight:600;color:#fff}
 .links{display:flex;flex-wrap:wrap;gap:1.4rem;font-weight:500}
 .card-text .links{margin-top:1.8rem;color:#fff}
 
@@ -104,6 +105,7 @@ footer .links{justify-content:center;margin-top:2.4rem}
   .card-text{width:auto;margin-inline:1.5rem;justify-content:flex-end;padding-bottom:1.75rem}
   .icon{width:56px;height:56px;border-radius:14px;margin-bottom:1rem}
   .card-text p{margin-top:.7rem;font-size:1.1rem}.card-text .links{margin-top:1rem}
+  .stats{margin-top:1rem;gap:.5rem 1.6rem;font-size:.95rem}.stats strong{font-size:1.6rem}
   .skills{padding-block:7rem 6rem}
   .work{padding-bottom:6rem}
   .work li{grid-template-columns:1fr;gap:.5rem}.work li span{text-align:left}
