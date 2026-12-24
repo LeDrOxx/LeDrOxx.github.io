@@ -10,167 +10,110 @@
 <meta property="og:title" content="Amine Ghorab, senior Flutter developer">
 <meta property="og:description" content="I build mobile apps people use every day.">
 <meta property="og:url" content="https://ledroxx.github.io/">
-<meta name="theme-color" content="#f3f6f2" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0d1613" media="(prefers-color-scheme: dark)">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#08060d">
+<link rel="icon" href="assets/rift.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-
-<header class="nav wrap">
+<header class="nav">
   <a class="brand" href="#top">Amine Ghorab</a>
-  <nav aria-label="Main">
-    <a href="#rift">Rift</a>
-    <a href="#apps">Apps</a>
-    <a href="#experience">Experience</a>
-    <a href="#contact">Contact</a>
-  </nav>
+  <nav aria-label="Main"><a href="#rift">Rift</a><a href="#apps">Apps</a><a href="#work">Work</a><a href="#contact">Contact</a></nav>
 </header>
 
 <main id="main">
-  <section class="hero wrap" id="top">
+  <section class="hero" id="top">
+    <div class="wall" aria-hidden="true">
+      <div class="col"><img src="assets/wall/raaz-1.jpg" alt="" decoding="sync"><img src="assets/wall/rift-chat-edits.jpg" alt="" decoding="sync"><img src="assets/wall/gifty-3.jpg" alt="" decoding="sync"><img src="assets/wall/ksa-1.jpg" alt="" decoding="sync"></div>
+      <div class="col"><img src="assets/wall/oomco-1.jpg" alt="" decoding="sync"><img src="assets/wall/gifty-6.jpg" alt="" decoding="sync"><img src="assets/wall/raaz-4.jpg" alt="" decoding="sync"><img src="assets/wall/rift-graph.jpg" alt="" decoding="sync"></div>
+      <div class="col"><img src="assets/wall/rift-home.jpg" alt="" decoding="sync"><img src="assets/wall/raaz-5.jpg" alt="" decoding="sync"><img src="assets/wall/oomco-3.jpg" alt="" decoding="sync"><img src="assets/wall/gifty-5.jpg" alt="" decoding="sync"></div>
+      <div class="col"><img src="assets/wall/gifty-2.jpg" alt="" decoding="sync"><img src="assets/wall/ennahar-3.jpg" alt="" decoding="sync"><img src="assets/wall/rift-terminal.jpg" alt="" decoding="sync"><img src="assets/wall/raaz-6.jpg" alt="" decoding="sync"></div>
+    </div>
     <div class="hero-text">
       <h1>I build mobile apps people use every day.</h1>
-      <p class="lead">I'm Mohammed Salah Amine Ghorab, a senior Flutter developer in Batna, Algeria. I've been shipping apps since 2020, for companies in Oman, Algeria, the UAE and Qatar.</p>
-      <p class="actions">
-        <a class="btn" href="mailto:g.medsalahamine@gmail.com">Email me</a>
-        <a class="btn ghost" href="https://github.com/LeDrOxx">See my GitHub</a>
-      </p>
-    </div>
-
-    <div class="phone-area">
-      <div class="phone" id="phone">
-        <div class="screen">
-          <div class="status" aria-hidden="true"><span id="clock">9:41</span><span class="battery"></span></div>
-          <div class="home" id="home">
-            <div class="widget"><strong>3</strong><span>apps past 100K installs on Google Play</span></div>
-            <button class="app" data-app="oomco"><img src="assets/oomco.png" alt="" width="64" height="64"><span>Oman Oil</span></button>
-            <button class="app" data-app="gifty"><img src="assets/gifty.png" alt="" width="64" height="64"><span>Gifty DZ</span></button>
-            <button class="app" data-app="ennahar"><img src="assets/ennahar_online.png" alt="" width="64" height="64"><span>Ennahar</span></button>
-            <button class="app" data-app="raaz"><img src="assets/raaz.png" alt="" width="64" height="64"><span>Raaz</span></button>
-            <button class="app" data-app="ksa"><img src="assets/oomco_ksa.png" alt="" width="64" height="64"><span>OOMCO KSA</span></button>
-            <button class="app" data-app="aligner"><img src="assets/aligner.png" alt="" width="64" height="64"><span>Aligner</span></button>
-            <button class="app" data-app="offerlik"><img src="assets/offerlik.png" alt="" width="64" height="64"><span>Offerlik</span></button>
-            <button class="app" data-app="rift"><img src="assets/rift.svg" alt="" width="64" height="64"><span>Rift</span></button>
-          </div>
-          <div class="opened" id="opened" role="dialog" aria-labelledby="o-name" hidden>
-            <img id="o-icon" src="assets/rift.svg" alt="" width="84" height="84">
-            <h2 id="o-name" tabindex="-1"></h2>
-            <p class="o-tag" id="o-tag"></p>
-            <p id="o-text"></p>
-            <a class="btn" id="o-link" href="#apps"></a>
-            <button class="close" id="o-close">Back to home screen</button>
-          </div>
-        </div>
-      </div>
-      <p class="hint">Tap an app to open it</p>
+      <p>Amine Ghorab, senior Flutter developer in Algeria. Three of my apps have passed 100K installs.</p>
+      <p class="actions"><a class="btn" href="#apps">See the apps</a><a class="btn ghost" href="mailto:g.medsalahamine@gmail.com">Email me</a></p>
     </div>
   </section>
 
   <section class="rift" id="rift">
-    <div class="wrap rift-grid">
-      <div>
-        <img class="rift-icon" src="assets/rift.svg" alt="" width="56" height="56">
-        <h2>Rift: code on your computer from your phone</h2>
-        <p>My own product. Rift runs Claude Code, a real terminal, git and live simulators on your computer, and you drive all of it from your phone. The phone talks straight to your computer, with no Rift servers in the middle.</p>
-        <ul>
-          <li>Phone app in Flutter, for iOS and Android</li>
-          <li>Agent in TypeScript, for macOS and Windows</li>
-          <li>Desktop app in Electron</li>
-          <li>Extensions for VS Code and JetBrains</li>
-        </ul>
-        <p class="actions">
-          <a class="btn light" href="https://www.riftassistant.com">Visit the Rift site</a>
-          <a class="btn ghost" href="https://github.com/LeDrOxx/rift">Read the source</a>
-        </p>
+    <div class="track"><div class="stage">
+      <div class="rift-text">
+        <h2>Rift</h2>
+        <p>My own product. Code on your computer from your phone.</p>
       </div>
-      <div class="shots">
-        <img src="assets/rift-phone-chat-approve.jpg" alt="Rift chat asking for approval before Claude runs a command" loading="lazy">
-        <img src="assets/rift-phone-device.jpg" alt="Rift streaming a live Android emulator" loading="lazy">
+      <div class="phones">
+        <figure class="left"><img src="assets/scenes/phone-home.jpg" alt="Rift home screen with the computer's battery, network and temperature"><figcaption>Your computer at a glance</figcaption></figure>
+        <figure class="right"><img src="assets/scenes/phone-device.jpg" alt="Rift streaming a live Android emulator"><figcaption>Live simulators</figcaption></figure>
+        <figure class="mid"><img src="assets/scenes/phone-chat-approve.jpg" alt="Rift chat asking for approval before Claude runs a command"><figcaption>Claude Code, approved by you</figcaption></figure>
       </div>
+    </div>
+    </div>
+    <div class="rift-more">
+      <p>The phone app is Flutter. The agent on your computer is TypeScript. There's a desktop app, plus VS Code and JetBrains extensions, and no Rift servers in the middle.</p>
+      <p class="actions"><a class="btn" href="https://www.riftassistant.com">Visit the Rift site</a><a class="btn ghost" href="https://github.com/LeDrOxx/rift">Read the source</a></p>
     </div>
   </section>
 
-  <section class="wrap block" id="apps">
+  <section class="apps" id="apps">
     <h2>Apps I've worked on</h2>
-    <ul class="apps">
-      <li>
-        <img src="assets/oomco.png" alt="" width="64" height="64" loading="lazy">
-        <div><h3>Oman Oil (OOMCO)</h3><p>Fuel cards, online top-ups and a station finder.</p></div>
-        <p class="count">100K+ installs</p>
-        <p class="links"><a href="https://play.google.com/store/apps/details?id=com.oomcoapp">Google Play</a><a href="https://apps.apple.com/om/app/omanoil/id1473560939">App Store</a></p>
-      </li>
-      <li>
-        <img src="assets/gifty.png" alt="" width="64" height="64" loading="lazy">
-        <div><h3>Gifty DZ</h3><p>Digital gifting, with a premium tier that maps nearby deals.</p></div>
-        <p class="count">100K+ installs</p>
-        <p class="links"><a href="https://play.google.com/store/apps/details?id=com.gifty.pro.android">Google Play</a></p>
-      </li>
-      <li>
-        <img src="assets/ennahar_online.png" alt="" width="64" height="64" loading="lazy">
-        <div><h3>Ennahar Online</h3><p>Algerian news with push notifications and cached articles.</p></div>
-        <p class="count">100K+ installs</p>
-        <p class="links"><a href="https://play.google.com/store/apps/details?id=com.ennahar.androidapp">Google Play</a></p>
-      </li>
-      <li>
-        <img src="assets/raaz.png" alt="" width="64" height="64" loading="lazy">
-        <div><h3>Raaz Financials</h3><p>Accounts, budgets and spending in one place.</p></div>
-        <p class="count"></p>
-        <p class="links"><a href="https://apps.apple.com/us/app/raaz-financials/id6758565080">App Store</a></p>
-      </li>
-      <li>
-        <img src="assets/oomco_ksa.png" alt="" width="64" height="64" loading="lazy">
-        <div><h3>OOMCO KSA</h3><p>The Oman Oil app for Saudi Arabia, with local offers.</p></div>
-        <p class="count"></p>
-        <p class="links"><a href="https://apps.apple.com/om/app/oomco-ksa/id6746410218">App Store</a></p>
-      </li>
-    </ul>
-    <p class="note">Install counts are from Google Play, December 2026.</p>
+    <article class="card" style="--c:#0b5fa5">
+      <img class="art" src="assets/scenes/oomco.jpg" alt="Oman Oil app showing a fuel card balance" loading="lazy">
+      <div class="card-text"><img class="icon" src="assets/oomco.png" alt="" width="72" height="72">
+        <h3>Oman Oil</h3><p>Fuel cards, top-ups and stations for drivers in Oman.</p><p class="stat">100K+ installs</p>
+        <p class="links"><a href="https://play.google.com/store/apps/details?id=com.oomcoapp">Google Play</a><a href="https://apps.apple.com/om/app/omanoil/id1473560939">App Store</a></p></div>
+    </article>
+    <article class="card" style="--c:#d10a6a">
+      <img class="art" src="assets/scenes/gifty.jpg" alt="Gifty DZ marketplace of gift cards" loading="lazy">
+      <div class="card-text"><img class="icon" src="assets/gifty.png" alt="" width="72" height="72">
+        <h3>Gifty DZ</h3><p>Gift cards, phone credit and bills in one Algerian app.</p><p class="stat">100K+ installs</p>
+        <p class="links"><a href="https://play.google.com/store/apps/details?id=com.gifty.pro.android">Google Play</a></p></div>
+    </article>
+    <article class="card" style="--c:#14459c">
+      <img class="art" src="assets/scenes/ennahar.jpg" alt="Ennahar Online showing newspaper front pages and a football story" loading="lazy">
+      <div class="card-text"><img class="icon" src="assets/ennahar_online.png" alt="" width="72" height="72">
+        <h3>Ennahar Online</h3><p>Algerian news, live TV and the daily paper.</p><p class="stat">100K+ installs</p>
+        <p class="links"><a href="https://play.google.com/store/apps/details?id=com.ennahar.androidapp">Google Play</a></p></div>
+    </article>
+    <article class="card" style="--c:#0d6e63">
+      <img class="art" src="assets/scenes/raaz.jpg" alt="Raaz Financials budget and health score screens" loading="lazy">
+      <div class="card-text"><img class="icon" src="assets/raaz.png" alt="" width="72" height="72">
+        <h3>Raaz Financials</h3><p>Accounts, budgets and spending in one place.</p>
+        <p class="links"><a href="https://apps.apple.com/us/app/raaz-financials/id6758565080">App Store</a></p></div>
+    </article>
+    <article class="card" style="--c:#3f8fb8">
+      <img class="art" src="assets/scenes/ksa.jpg" alt="OOMCO KSA map of nearby fuel stations" loading="lazy">
+      <div class="card-text"><img class="icon" src="assets/oomco_ksa.png" alt="" width="72" height="72">
+        <h3>OOMCO KSA</h3><p>Fuel stations and offers across Saudi Arabia.</p>
+        <p class="links"><a href="https://apps.apple.com/om/app/oomco-ksa/id6746410218">App Store</a></p></div>
+    </article>
   </section>
 
-  <section class="wrap block" id="experience">
-    <h2>Experience</h2>
-    <ol class="jobs">
-      <li><p class="when">2021 to now</p><div><h3>FoxCode</h3><p class="role">Flutter developer, full-time, remote from Muscat, Oman</p>
-        <p>Oman Oil, which reached 21K+ daily active users, plus OOMCO KSA and Raaz Financials. Also a point-of-sale app with native barcode scanning, a staff attendance app with location check-ins, workshop booking for Urban October 2024, and the Darrbak tourism platform.</p></div></li>
-      <li><p class="when">2023 to now</p><div><h3>Gifty DZ</h3><p class="role">Flutter developer, part-time, remote from Algiers</p>
-        <p>Reworked the main app so it renders faster, then built Gifty Plus subscriptions, the partner app for vendors, and a voucher tool for field agents.</p></div></li>
-      <li><p class="when">2021 to now</p><div><h3>Ultra Digital</h3><p class="role">Flutter developer, freelance, remote from Algiers</p>
-        <p>News apps for Ennahar Online, La Patrie News, Tadamsa News and El Ikhbaria.</p></div></li>
-      <li><p class="when">Feb to May 2025</p><div><h3>Aligner Steps</h3><p class="role">Flutter developer, part-time, remote from the UAE</p>
-        <p>An app that keeps orthodontic patients on track, with calendar sync, reminders and progress shared with their orthodontist.</p></div></li>
-      <li><p class="when">2021 to 2022</p><div><h3>Offerlik</h3><p class="role">Flutter developer, part-time, remote from the UAE</p>
-        <p>A deals marketplace: one app for shoppers, one for merchants, linked by QR code redemption.</p></div></li>
-      <li><p class="when">2020</p><div><h3>TRex IT and Reward</h3><p class="role">Flutter developer in Batna, Algeria, and remote from Doha, Qatar</p>
-        <p>The Aures Market shopping app, and the design and frontend of a restaurant loyalty app.</p></div></li>
+  <section class="skills">
+    <p class="words">I work in Flutter, Dart and Kotlin, with Riverpod or BLoC. Firebase, REST and WebSocket for data. Stripe, Thawani, Telr and Tabby for payments. Maestro and Codemagic to test and ship. TypeScript, Electron and WebRTC when a phone isn't enough.</p>
+  </section>
+
+  <section class="work" id="work">
+    <h2>Where I've worked</h2>
+    <ol>
+      <li><h3>FoxCode</h3><p>Oman Oil, OOMCO KSA, Raaz, point of sale and attendance apps. Full-time, remote from Oman.</p><span>2021 to now</span></li>
+      <li><h3>Gifty DZ</h3><p>Gifty, Gifty Plus, the partner app and a tool for field agents.</p><span>2023 to now</span></li>
+      <li><h3>Ultra Digital</h3><p>Ennahar Online, La Patrie News, Tadamsa News and El Ikhbaria.</p><span>2021 to now</span></li>
+      <li><h3>Aligner Steps</h3><p>Reminders and progress tracking for orthodontic patients.</p><span>2025</span></li>
+      <li><h3>Offerlik</h3><p>A deals marketplace with QR redemption, for shoppers and merchants.</p><span>2021 to 2022</span></li>
+      <li><h3>TRex IT, Reward</h3><p>A shopping app in Algeria and a restaurant loyalty app in Qatar.</p><span>2020</span></li>
     </ol>
-  </section>
-
-  <section class="wrap block" id="skills">
-    <h2>What I work with</h2>
-    <dl class="skills">
-      <div><dt>Mobile</dt><dd>Flutter, Dart, Kotlin, Java</dd></div>
-      <div><dt>State and structure</dt><dd>Riverpod, BLoC and Cubit, Provider, Clean Architecture</dd></div>
-      <div><dt>Data</dt><dd>Firebase, Firestore, REST, WebSocket, Hive, Drift</dd></div>
-      <div><dt>Payments</dt><dd>Thawani, Stripe, Telr, Tabby</dd></div>
-      <div><dt>Testing and release</dt><dd>Maestro, Flutter Test, Codemagic, Crashlytics, both app stores</dd></div>
-      <div><dt>Beyond mobile</dt><dd>TypeScript, Node.js, Electron, WebRTC</dd></div>
-      <div><dt>Education</dt><dd>Master's (2021) and Bachelor's (2019) in ICT, Constantine 2 University</dd></div>
-      <div><dt>Languages</dt><dd>Arabic (native), English (professional), French (limited)</dd></div>
-    </dl>
+    <p class="edu">Master's degree in ICT, Constantine 2 University, 2021. I speak Arabic, English and some French.</p>
   </section>
 </main>
 
 <footer id="contact">
-  <div class="wrap">
-    <h2>Have an app in mind?</h2>
-    <p><a class="mail" href="mailto:g.medsalahamine@gmail.com">g.medsalahamine@gmail.com</a></p>
-    <p class="social"><a href="https://github.com/LeDrOxx">GitHub</a><a href="https://www.linkedin.com/in/mohamed-salah-amine-ghorab-61b2b8188/">LinkedIn</a><a href="https://www.riftassistant.com">Rift</a></p>
-  </div>
+  <h2>Have an app in mind?</h2>
+  <p><a class="mail" href="mailto:g.medsalahamine@gmail.com">g.medsalahamine@gmail.com</a></p>
+  <p class="links"><a href="https://github.com/LeDrOxx">GitHub</a><a href="https://www.linkedin.com/in/mohamed-salah-amine-ghorab-61b2b8188/">LinkedIn</a></p>
 </footer>
 <script src="main.js"></script>
 </body>
