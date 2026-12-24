@@ -90,7 +90,8 @@ footer .links{justify-content:center;margin-top:2.4rem}
 
 @media (max-width:760px){
   .nav nav{gap:1rem;font-size:1rem}
-  .nav{padding-inline:1.25rem}
+  .nav{padding-inline:1.25rem;padding-top:.9rem}
+  .brand{font-size:1rem;line-height:1.2}.brand span{display:block}
   .hero::after{background:linear-gradient(0deg,var(--bg) 34%,rgb(8 6 13/.8) 54%,rgb(20 10 48/.1) 74%)}
   .wall{width:820px;left:54%;top:30%;gap:16px}.col{gap:16px}.col img{border-radius:18px}
   @keyframes drift{to{transform:translateY(calc((-100% - 16px)/3))}}
@@ -109,4 +110,4 @@ footer .links{justify-content:center;margin-top:2.4rem}
 }
 @media (max-width:400px){.brand{font-size:1rem}.nav nav{gap:.75rem;font-size:.92rem}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
-@media (max-width:360px){.nav nav a:last-child{display:none}}
+@media (max-width:360px){.nav nav a:last-child{display:none}h1{font-size:2.35rem}.hero-text>p:not(.actions){font-size:1.1rem;margin-top:1rem}.hero .actions{margin-top:1.5rem}.hero .btn{padding:.75rem 1.1rem}}
