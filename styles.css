@@ -61,6 +61,7 @@ figcaption{margin-top:1.1rem;color:#d2c9e0;font-weight:500;white-space:nowrap;di
 .card{--k:0;position:sticky;top:5rem;height:calc(100svh - 7rem);min-height:480px;max-height:820px;margin-bottom:2rem;border-radius:36px;overflow:hidden;background:#110d1a;box-shadow:0 -20px 60px rgb(0 0 0/.5),inset 0 0 0 1px var(--line);transform:scale(calc(1 - var(--k)*.06));transform-origin:50% 0}
 .card::after{content:"";position:absolute;inset:0;background:#08060d;opacity:calc(var(--k)*.65);pointer-events:none}
 .art{position:absolute;inset:0 0 0 auto;width:68%;height:100%;object-fit:cover;object-position:50% 45%;mask-image:linear-gradient(90deg,transparent 7%,#000 50%)}
+.art.tall{padding-left:max(19%,calc(68% - 470px));background:#cbe6f4;object-position:50% 0;mask-image:linear-gradient(90deg,transparent 8%,#000 46%)}
 .card::before{content:"";position:absolute;inset:0;background:radial-gradient(75% 100% at 62% 50%,var(--c),transparent);opacity:.55}
 .card-text{position:relative;z-index:1;height:100%;width:min(27rem,42%);margin-left:clamp(1.5rem,4vw,4rem);display:flex;flex-direction:column;justify-content:center}
 .icon{width:72px;height:72px;border-radius:18px;margin-bottom:1.6rem}
@@ -102,6 +103,7 @@ footer .links{justify-content:center;margin-top:2.4rem}
   .left figcaption,.right figcaption{display:none}
   .card{border-radius:28px;top:4.5rem;height:calc(100svh - 6rem)}
   .art{inset:0 0 auto;width:100%;height:58%;mask-image:linear-gradient(#000 60%,transparent)}
+  .art.tall{padding-left:0;mask-image:linear-gradient(#000 72%,transparent)}
   .card-text{width:auto;margin-inline:1.5rem;justify-content:flex-end;padding-bottom:1.75rem}
   .icon{width:56px;height:56px;border-radius:14px;margin-bottom:1rem}
   .card-text p{margin-top:.7rem;font-size:1.1rem}.card-text .links{margin-top:1rem}
