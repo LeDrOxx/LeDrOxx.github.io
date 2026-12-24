@@ -105,7 +105,7 @@ footer .links{justify-content:center;margin-top:2.4rem}
   .card-text{width:auto;margin-inline:1.5rem;justify-content:flex-end;padding-bottom:1.75rem}
   .icon{width:56px;height:56px;border-radius:14px;margin-bottom:1rem}
   .card-text p{margin-top:.7rem;font-size:1.1rem}.card-text .links{margin-top:1rem}
-  .stats{margin-top:1rem;gap:.5rem 1.6rem;font-size:.95rem}.stats strong{font-size:1.6rem}
+  .stats{margin-top:1rem;gap:1.4rem;flex-wrap:nowrap;font-size:.95rem;line-height:1.3}.stats li{max-width:9.5rem}.stats strong{font-size:1.6rem}
   .skills{padding-block:7rem 6rem}
   .work{padding-bottom:6rem}
   .work li{grid-template-columns:1fr;gap:.5rem}.work li span{text-align:left}
