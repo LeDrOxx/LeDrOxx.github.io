@@ -1,0 +1,6 @@
+{
+  "hosting": {
+    "public": ".",
+    "ignore": ["firebase.json", "README.md", "store_links.txt", "firepit-log.txt", "**/.*", "**/node_modules/**"]
+  }
+}

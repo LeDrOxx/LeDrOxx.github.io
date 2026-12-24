@@ -1,486 +1,177 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;700&display=swap">
-  <title>Lmdahdeh Menu</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amine Ghorab, senior Flutter developer</title>
+<meta name="description" content="Amine Ghorab is a senior Flutter developer in Algeria. Fuel cards, gifting, news and finance apps, and Rift, which lets you code on your computer from your phone.">
+<link rel="canonical" href="https://ledroxx.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Amine Ghorab, senior Flutter developer">
+<meta property="og:description" content="I build mobile apps people use every day.">
+<meta property="og:url" content="https://ledroxx.github.io/">
+<meta name="theme-color" content="#f3f6f2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1613" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
-  <header>
-    <img src="./img/logo-inline.png" alt="L'Mdahdeh Logo" height="200">
-  </header>
+<a class="skip" href="#main">Skip to content</a>
 
-</body>
+<header class="nav wrap">
+  <a class="brand" href="#top">Amine Ghorab</a>
+  <nav aria-label="Main">
+    <a href="#rift">Rift</a>
+    <a href="#apps">Apps</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
 
-<section>
-  <table>
-    <tr>
-      <td>
-        <h2>Pizzas 🍕</h2>
-      </td>
-      <td>
-        <p>(L / XL / XXL)</p>
-      </td>
-    </tr>
-  </table>
-  <table class="menu-table">
-    <!-- Viande hachée -->
-    <tr>
-      <td><strong>Viande hachée</strong></td>
-      <td>350 DA / 750 DA / 1200 DA</td>
-    </tr>
-    <tr>
-      <td>Sauce Tomate, Cheddar, Viande Hachée</td>
-    </tr>
-
-    <!-- Marguerite -->
-    <tr>
-      <td><strong>Marguerite</strong></td>
-      <td>300 DA / 650 DA / 1000 DA</td>
-    </tr>
-    <tr>
-      <td>Sauce Tomate, Cheddar</td>
-    </tr>
-
-    <!-- Escalope -->
-    <tr>
-      <td><strong>Escalope</strong></td>
-      <td>350 DA / 750 DA / 1200 DA</td>
-    </tr>
-    <tr>
-      <td>Sauce Tomate, Cheddar, Escalope</td>
-    </tr>
-
-    <!-- Thon -->
-    <tr>
-      <td><strong>Thon</strong></td>
-      <td>350 DA / 750 DA / 1200 DA</td>
-    </tr>
-    <tr>
-      <td>Sauce Tomate, Cheddar, Thon</td>
-    </tr>
-
-    <!-- Végétarienne -->
-    <tr>
-      <td><strong>Végétarienne</strong></td>
-      <td>400 DA / 850 DA / 1300 DA</td>
-    </tr>
-    <tr>
-      <td>Sauce Tomate, Cheddar, Oignon, Poivrons, Courgettes, Aubergines</td>
-    </tr>
-
-    <!-- 4 saison -->
-    <tr>
-      <td><strong>4 saison</strong></td>
-      <td>600 DA / 1100 DA / 1500 DA</td>
-    </tr>
-    <tr>
-      <td>Sauce Tomate, Cheddar, Viande Hachée, Escalope, Thon, Comambert</td>
-    </tr>
-
-    <!-- 4 fromage -->
-    <tr>
-      <td><strong>4 fromage</strong></td>
-      <td>600 DA / 1100 DA / 1500 DA</td>
-    </tr>
-    <tr>
-      <td>Sauce Tomate, Cheddar, Gruyère, Comambert</td>
-    </tr>
-
-    <!-- L’mdahdeh -->
-    <tr>
-      <td><strong>L’mdahdeh</strong></td>
-      <td>600 DA / 1100 DA / 1500 DA</td>
-    </tr>
-    <tr>
-      <td>Le Choix du Chef</td>
-    </tr>
-
-    <!-- Repeat similar structure for other pizza items... -->
-  </table>
-</section>
-
-<section>
-  <table>
-    <tr>
-      <td>
-        <h2>Sauce Blanche 🧀</h2>
-      </td>
-      <td>
-        <p>(L / XL / XXL)</p>
-      </td>
-    </tr>
-  </table>
-  <table class="menu-table">
-    <!-- Blanca -->
-    <tr>
-      <td><strong>Blanca</strong></td>
-      <td>350 DA / 750 DA / 1150 DA</td>
-    </tr>
-    <tr>
-      <td>Sauce Blanche, Fromage</td>
-    </tr>
-
-    <!-- Mama -->
-    <tr>
-      <td><strong>Mama</strong></td>
-      <td>400 DA / 850 DA / 1200 DA</td>
-    </tr>
-    <tr>
-      <td>Sauce Blanche, Fromage, Thon, Onion</td>
-    </tr>
-
-    <!-- Milana -->
-    <tr>
-      <td><strong>Milana</strong></td>
-      <td>450 DA / 950 DA / 1250 DA</td>
-    </tr>
-    <tr>
-      <td>Sauce Blanche, Fromage, Viande Hachée</td>
-    </tr>
-
-    <!-- Boisée poulet -->
-    <tr>
-      <td><strong>Boisée poulet</strong></td>
-      <td>450 DA / 950 DA / 1250 DA</td>
-    </tr>
-    <tr>
-      <td>Sauce Blanche, Fromage, Poulet</td>
-    </tr>
-
-    <!-- Végétarienne -->
-    <tr>
-      <td><strong>Végétarienne</strong></td>
-      <td>450 DA / 950 DA / 1300 DA</td>
-    </tr>
-    <tr>
-      <td>Sauce Blanche, Fromage, Oignon, Poivrons, Courgettes, Aubergines</td>
-    </tr>
-
-    <!-- 4 fromage -->
-    <tr>
-      <td><strong>4 fromage</strong></td>
-      <td>650 DA / 1200 DA / 1500 DA</td>
-    </tr>
-    <tr>
-      <td>Sauce Blanche, Fromage, Cheddar, Gruyère, Comambert</td>
-    </tr>
-
-    <!-- 4 saison -->
-    <tr>
-      <td><strong>4 saison</strong></td>
-      <td>650 DA / 1300 DA / 1650 DA</td>
-    </tr>
-    <tr>
-      <td>Sauce Blanche, Fromage, Viande Hachée, Escalope, Thon, Comambert</td>
-    </tr>
-
-    <!-- Repeat similar structure for other Sauce Blanche items... -->
-  </table>
-</section>
-
-
-<section>
-  <h2>Souflet 🥧</h2>
-  <table class="menu-table">
-    <!-- Viande hachée -->
-    <tr>
-      <td><strong>Viande hachée</strong></td>
-      <td>450 DA</td>
-    </tr>
-
-    <!-- Poulet -->
-    <tr>
-      <td><strong>Poulet</strong></td>
-      <td>450 DA</td>
-    </tr>
-
-    <!-- Merguez -->
-    <tr>
-      <td><strong>Merguez</strong></td>
-      <td>450 DA</td>
-    </tr>
-
-    <!-- 3 fromage -->
-    <tr>
-      <td><strong>3 fromage</strong></td>
-      <td>500 DA</td>
-    </tr>
-
-    <!-- Foie -->
-    <tr>
-      <td><strong>Foie</strong></td>
-      <td>600 DA</td>
-    </tr>
-
-    <!-- Mixtes -->
-    <tr>
-      <td><strong>Mixtes</strong></td>
-      <td>700 DA</td>
-    </tr>
-  </table>
-</section>
-
-
-<section>
-  <h2>Burger 🍔</h2>
-  <table class="menu-table">
-    <!-- Cheese burger -->
-    <tr>
-      <td><strong>Cheese burger</strong></td>
-      <td>1200 DA</td>
-    </tr>
-    <tr>
-      <td>Viande Hachée, Salad, Tomate, Oignon, Fromage</td>
-    </tr>
-
-    <!-- Zinger burger -->
-    <tr>
-      <td><strong>Zinger burger</strong></td>
-      <td>1300 DA</td>
-    </tr>
-    <tr>
-      <td>Brosted, Salade, Tomate, Oignon, Fromage</td>
-    </tr>
-
-    <!-- No meat -->
-    <tr>
-      <td><strong>No meat</strong></td>
-      <td>1100 DA</td>
-    </tr>
-    <tr>
-      <td>2 Œuf, Salade, Tomate, Fromage, Oignon</td>
-    </tr>
-
-    <!-- Cheiken burger -->
-    <tr>
-      <td><strong>Cheiken burger</strong></td>
-      <td>1300 DA</td>
-    </tr>
-    <tr>
-      <td>Blanc de poulet, Salade, Tomate, Oignon, Fromage</td>
-    </tr>
-
-    <!-- Big burger -->
-    <tr>
-      <td><strong>Big burger</strong></td>
-      <td>1500 DA</td>
-    </tr>
-    <tr>
-      <td>2 Viande hachée, 2 Fromage, Salade, Tomate, Oignon</td>
-    </tr>
-
-    <!-- L’mdahdeh burger -->
-    <tr>
-      <td><strong>L’mdahdeh burger</strong></td>
-      <td>1600 DA</td>
-    </tr>
-    <tr>
-      <td>Le Choix du Chef</td>
-    </tr>
-  </table>
-</section>
-
-
-<section>
-  <h2>Tacos 🌮</h2>
-  <table class="menu-table">
-    <!-- Algérien -->
-    <tr>
-      <td><strong>Algérien</strong></td>
-      <td>400 DA</td>
-    </tr>
-    <tr>
-      <td>Chawarma, Frites, Cheddar, Sauce fromagère</td>
-    </tr>
-
-    <!-- Twister -->
-    <tr>
-      <td><strong>Twister</strong></td>
-      <td>400 DA</td>
-    </tr>
-    <tr>
-      <td>Crispy Chicken, Frites, Cheddar, Sauce Fromagère</td>
-    </tr>
-
-    <!-- Fois -->
-    <tr>
-      <td><strong>Fois</strong></td>
-      <td>400 DA</td>
-    </tr>
-    <tr>
-      <td>Fois, Frites, Cheddar, Sauce Fromagère</td>
-    </tr>
-
-    <!-- Fajitas viande -->
-    <tr>
-      <td><strong>Fajitas viande</strong></td>
-      <td>400 DA</td>
-    </tr>
-    <tr>
-      <td>Steak de Viande, Poivrons, Sauce Fromagère</td>
-    </tr>
-
-    <!-- Fajitas poulet -->
-    <tr>
-      <td><strong>Fajitas poulet</strong></td>
-      <td>300 DA</td>
-    </tr>
-    <tr>
-      <td>Poulet, Poivrons, Sauce Fromagère</td>
-    </tr>
-
-    <!-- Fajitas panaché -->
-    <tr>
-      <td><strong>Fajitas panaché</strong></td>
-      <td>400 DA</td>
-    </tr>
-    <tr>
-      <td>2 Viande, Poivrons, Sauce Fromagère</td>
-    </tr>
-
-    <!-- Panachee -->
-    <tr>
-      <td><strong>Panachee</strong></td>
-      <td>450 DA</td>
-    </tr>
-    <tr>
-      <td>2 Viande, Frites, Cheddar, Sauce Fromagère</td>
-    </tr>
-
-    <!-- Tacos L’mdahdeh -->
-    <tr>
-      <td><strong>Tacos L’mdahdeh</strong></td>
-      <td>600 DA</td>
-    </tr>
-    <tr>
-      <td>Le Choix du Chef</td>
-    </tr>
-  </table>
-</section>
-
-
-<section>
-  <h2>Souplement Ingredients 🍲</h2>
-  <table class="menu-table">
-    <!-- Poulet/Viande hachée -->
-    <tr>
-      <td><strong>Poulet/Viande hachée</strong></td>
-      <td>150 DA</td>
-    </tr>
-
-    <!-- Comambert/Cheddar -->
-    <tr>
-      <td><strong>Comambert/Cheddar</strong></td>
-      <td>150 DA</td>
-    </tr>
-  </table>
-</section>
-
-
-<section>
-  <h2>Snacks 🥙</h2>
-  <table class="menu-table">
-    <!-- Chawarma -->
-    <tr>
-      <td><strong>Chawarma</strong></td>
-      <td>300 DA</td>
-    </tr>
-
-    <!-- Viande hachée -->
-    <tr>
-      <td><strong>Viande hachée</strong></td>
-      <td>300 DA</td>
-    </tr>
-
-    <!-- Poulet mariné -->
-    <tr>
-      <td><strong>Poulet mariné</strong></td>
-      <td>300 DA</td>
-    </tr>
-
-    <!-- Panaché -->
-    <tr>
-      <td><strong>Panaché</strong></td>
-      <td>350 DA</td>
-    </tr>
-
-    <!-- Twister -->
-    <tr>
-      <td><strong>Twister</strong></td>
-      <td>350 DA</td>
-    </tr>
-  </table>
-</section>
-
-<section>
-  <h2>Plats 🍛</h2>
-  <table class="menu-table">
-    <!-- Plat chawarma -->
-    <tr>
-      <td><strong>Plat chawarma</strong></td>
-      <td>650 DA</td>
-    </tr>
-
-    <!-- Plat viande hachée -->
-    <tr>
-      <td><strong>Plat viande hachée</strong></td>
-      <td>650 DA</td>
-    </tr>
-
-    <!-- Plat poulet -->
-    <tr>
-      <td><strong>Plat poulet</strong></td>
-      <td>650 DA</td>
-    </tr>
-
-    <!-- Plat L’mdahdeh -->
-    <tr>
-      <td><strong>Plat L’mdahdeh</strong></td>
-      <td>800 DA</td>
-    </tr>
-  </table>
-</section>
-
-
-<section>
-  <h2>Boissons 🥤</h2>
-  <table class="menu-table">
-    <!-- Bouteille d’eau -->
-    <tr>
-      <td><strong>Bouteille d’eau</strong></td>
-      <td>45 DA</td>
-    </tr>
-
-    <!-- Canette -->
-    <tr>
-      <td><strong>Canette</strong></td>
-      <td>80 DA</td>
-    </tr>
-
-    <!-- Bouteille 1 L -->
-    <tr>
-      <td><strong>Bouteille 1 L</strong></td>
-      <td>120 DA</td>
-    </tr>
-  </table>
-</section>
-
-<table class="social-links">
-  <td>
-    <div>
-      <a href="https://www.instagram.com/lmdahdeh.batna/" target="_blank">
-        <img src="./img/ic_instagram.png" alt="Instagram">
-      </a>
-      <a href="https://www.facebook.com/profile.php?id=61554166569055" target="_blank">
-        <img src="./img/ic_facebook.png" alt="Facebook">
-      </a>
+<main id="main">
+  <section class="hero wrap" id="top">
+    <div class="hero-text">
+      <h1>I build mobile apps people use every day.</h1>
+      <p class="lead">I'm Mohammed Salah Amine Ghorab, a senior Flutter developer in Batna, Algeria. I've been shipping apps since 2020, for companies in Oman, Algeria, the UAE and Qatar.</p>
+      <p class="actions">
+        <a class="btn" href="mailto:g.medsalahamine@gmail.com">Email me</a>
+        <a class="btn ghost" href="https://github.com/LeDrOxx">See my GitHub</a>
+      </p>
     </div>
-    <p><a href="tel:0795 98 93 52">Phone: 0795 98 93 52</a></p>
-  </td>
-</table>
+
+    <div class="phone-area">
+      <div class="phone" id="phone">
+        <div class="screen">
+          <div class="status" aria-hidden="true"><span id="clock">9:41</span><span class="battery"></span></div>
+          <div class="home" id="home">
+            <div class="widget"><strong>3</strong><span>apps past 100K installs on Google Play</span></div>
+            <button class="app" data-app="oomco"><img src="assets/oomco.png" alt="" width="64" height="64"><span>Oman Oil</span></button>
+            <button class="app" data-app="gifty"><img src="assets/gifty.png" alt="" width="64" height="64"><span>Gifty DZ</span></button>
+            <button class="app" data-app="ennahar"><img src="assets/ennahar_online.png" alt="" width="64" height="64"><span>Ennahar</span></button>
+            <button class="app" data-app="raaz"><img src="assets/raaz.png" alt="" width="64" height="64"><span>Raaz</span></button>
+            <button class="app" data-app="ksa"><img src="assets/oomco_ksa.png" alt="" width="64" height="64"><span>OOMCO KSA</span></button>
+            <button class="app" data-app="aligner"><img src="assets/aligner.png" alt="" width="64" height="64"><span>Aligner</span></button>
+            <button class="app" data-app="offerlik"><img src="assets/offerlik.png" alt="" width="64" height="64"><span>Offerlik</span></button>
+            <button class="app" data-app="rift"><img src="assets/rift.svg" alt="" width="64" height="64"><span>Rift</span></button>
+          </div>
+          <div class="opened" id="opened" role="dialog" aria-labelledby="o-name" hidden>
+            <img id="o-icon" src="assets/rift.svg" alt="" width="84" height="84">
+            <h2 id="o-name" tabindex="-1"></h2>
+            <p class="o-tag" id="o-tag"></p>
+            <p id="o-text"></p>
+            <a class="btn" id="o-link" href="#apps"></a>
+            <button class="close" id="o-close">Back to home screen</button>
+          </div>
+        </div>
+      </div>
+      <p class="hint">Tap an app to open it</p>
+    </div>
+  </section>
+
+  <section class="rift" id="rift">
+    <div class="wrap rift-grid">
+      <div>
+        <img class="rift-icon" src="assets/rift.svg" alt="" width="56" height="56">
+        <h2>Rift: code on your computer from your phone</h2>
+        <p>My own product. Rift runs Claude Code, a real terminal, git and live simulators on your computer, and you drive all of it from your phone. The phone talks straight to your computer, with no Rift servers in the middle.</p>
+        <ul>
+          <li>Phone app in Flutter, for iOS and Android</li>
+          <li>Agent in TypeScript, for macOS and Windows</li>
+          <li>Desktop app in Electron</li>
+          <li>Extensions for VS Code and JetBrains</li>
+        </ul>
+        <p class="actions">
+          <a class="btn light" href="https://www.riftassistant.com">Visit the Rift site</a>
+          <a class="btn ghost" href="https://github.com/LeDrOxx/rift">Read the source</a>
+        </p>
+      </div>
+      <div class="shots">
+        <img src="assets/rift-phone-chat-approve.jpg" alt="Rift chat asking for approval before Claude runs a command" loading="lazy">
+        <img src="assets/rift-phone-device.jpg" alt="Rift streaming a live Android emulator" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap block" id="apps">
+    <h2>Apps I've worked on</h2>
+    <ul class="apps">
+      <li>
+        <img src="assets/oomco.png" alt="" width="64" height="64" loading="lazy">
+        <div><h3>Oman Oil (OOMCO)</h3><p>Fuel cards, online top-ups and a station finder.</p></div>
+        <p class="count">100K+ installs</p>
+        <p class="links"><a href="https://play.google.com/store/apps/details?id=com.oomcoapp">Google Play</a><a href="https://apps.apple.com/om/app/omanoil/id1473560939">App Store</a></p>
+      </li>
+      <li>
+        <img src="assets/gifty.png" alt="" width="64" height="64" loading="lazy">
+        <div><h3>Gifty DZ</h3><p>Digital gifting, with a premium tier that maps nearby deals.</p></div>
+        <p class="count">100K+ installs</p>
+        <p class="links"><a href="https://play.google.com/store/apps/details?id=com.gifty.pro.android">Google Play</a></p>
+      </li>
+      <li>
+        <img src="assets/ennahar_online.png" alt="" width="64" height="64" loading="lazy">
+        <div><h3>Ennahar Online</h3><p>Algerian news with push notifications and cached articles.</p></div>
+        <p class="count">100K+ installs</p>
+        <p class="links"><a href="https://play.google.com/store/apps/details?id=com.ennahar.androidapp">Google Play</a></p>
+      </li>
+      <li>
+        <img src="assets/raaz.png" alt="" width="64" height="64" loading="lazy">
+        <div><h3>Raaz Financials</h3><p>Accounts, budgets and spending in one place.</p></div>
+        <p class="count"></p>
+        <p class="links"><a href="https://apps.apple.com/us/app/raaz-financials/id6758565080">App Store</a></p>
+      </li>
+      <li>
+        <img src="assets/oomco_ksa.png" alt="" width="64" height="64" loading="lazy">
+        <div><h3>OOMCO KSA</h3><p>The Oman Oil app for Saudi Arabia, with local offers.</p></div>
+        <p class="count"></p>
+        <p class="links"><a href="https://apps.apple.com/om/app/oomco-ksa/id6746410218">App Store</a></p>
+      </li>
+    </ul>
+    <p class="note">Install counts are from Google Play, December 2026.</p>
+  </section>
+
+  <section class="wrap block" id="experience">
+    <h2>Experience</h2>
+    <ol class="jobs">
+      <li><p class="when">2021 to now</p><div><h3>FoxCode</h3><p class="role">Flutter developer, full-time, remote from Muscat, Oman</p>
+        <p>Oman Oil, which reached 21K+ daily active users, plus OOMCO KSA and Raaz Financials. Also a point-of-sale app with native barcode scanning, a staff attendance app with location check-ins, workshop booking for Urban October 2024, and the Darrbak tourism platform.</p></div></li>
+      <li><p class="when">2023 to now</p><div><h3>Gifty DZ</h3><p class="role">Flutter developer, part-time, remote from Algiers</p>
+        <p>Reworked the main app so it renders faster, then built Gifty Plus subscriptions, the partner app for vendors, and a voucher tool for field agents.</p></div></li>
+      <li><p class="when">2021 to now</p><div><h3>Ultra Digital</h3><p class="role">Flutter developer, freelance, remote from Algiers</p>
+        <p>News apps for Ennahar Online, La Patrie News, Tadamsa News and El Ikhbaria.</p></div></li>
+      <li><p class="when">Feb to May 2025</p><div><h3>Aligner Steps</h3><p class="role">Flutter developer, part-time, remote from the UAE</p>
+        <p>An app that keeps orthodontic patients on track, with calendar sync, reminders and progress shared with their orthodontist.</p></div></li>
+      <li><p class="when">2021 to 2022</p><div><h3>Offerlik</h3><p class="role">Flutter developer, part-time, remote from the UAE</p>
+        <p>A deals marketplace: one app for shoppers, one for merchants, linked by QR code redemption.</p></div></li>
+      <li><p class="when">2020</p><div><h3>TRex IT and Reward</h3><p class="role">Flutter developer in Batna, Algeria, and remote from Doha, Qatar</p>
+        <p>The Aures Market shopping app, and the design and frontend of a restaurant loyalty app.</p></div></li>
+    </ol>
+  </section>
+
+  <section class="wrap block" id="skills">
+    <h2>What I work with</h2>
+    <dl class="skills">
+      <div><dt>Mobile</dt><dd>Flutter, Dart, Kotlin, Java</dd></div>
+      <div><dt>State and structure</dt><dd>Riverpod, BLoC and Cubit, Provider, Clean Architecture</dd></div>
+      <div><dt>Data</dt><dd>Firebase, Firestore, REST, WebSocket, Hive, Drift</dd></div>
+      <div><dt>Payments</dt><dd>Thawani, Stripe, Telr, Tabby</dd></div>
+      <div><dt>Testing and release</dt><dd>Maestro, Flutter Test, Codemagic, Crashlytics, both app stores</dd></div>
+      <div><dt>Beyond mobile</dt><dd>TypeScript, Node.js, Electron, WebRTC</dd></div>
+      <div><dt>Education</dt><dd>Master's (2021) and Bachelor's (2019) in ICT, Constantine 2 University</dd></div>
+      <div><dt>Languages</dt><dd>Arabic (native), English (professional), French (limited)</dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Have an app in mind?</h2>
+    <p><a class="mail" href="mailto:g.medsalahamine@gmail.com">g.medsalahamine@gmail.com</a></p>
+    <p class="social"><a href="https://github.com/LeDrOxx">GitHub</a><a href="https://www.linkedin.com/in/mohamed-salah-amine-ghorab-61b2b8188/">LinkedIn</a><a href="https://www.riftassistant.com">Rift</a></p>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
 </html>

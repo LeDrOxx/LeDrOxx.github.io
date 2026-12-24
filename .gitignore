@@ -1,0 +1,6 @@
+.DS_Store
+.firebase/
+node_modules/
+*.log
+firepit-log.txt
+store_links.txt
